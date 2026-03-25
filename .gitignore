@@ -1,0 +1,84 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+
+# Thumbnails
+.Spotlight-V100
+.Trashes
+
+# VS Code
+.vscode/
+
+# JetBrains IDEs (IntelliJ)
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# IntelliJ specific
+.idea_modules/
+
+# Logs & runtime files
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Dependency directories
+node_modules/
+bower_components/
+
+# Build output
+dist/
+build/
+out/
+target/
+
+# Environment variables
+.env
+.env.*
+*.local
+
+# OS / Editor temp files
+*.swp
+*.swo
+*~
+*.tmp
+*.temp
+
+# Package managers
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Java
+*.class
+*.jar
+*.war
+
+# Misc
+coverage/
+.cache/
+
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+
+# AI
+CLAUDE.md
+AGENTS.md
+
+# temperary files
+temp/
